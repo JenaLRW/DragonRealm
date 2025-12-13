@@ -1,5 +1,9 @@
 {
-    "editor.quickSuggestions": false,
+    "editor.quickSuggestions": {
+        "other": false,
+        "comments": false,
+        "strings": false
+    },
     "editor.suggestOnTriggerCharacters": false,
     "editor.parametersHints.enabled": false
     }
